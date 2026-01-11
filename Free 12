@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Corporate Website</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Reset & Basic Styles */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; line-height: 1.6; color: #333; overflow-x: hidden; }
+        
+        /* Navigation */
+        nav {
+            background: #2c3e50;
+            color: #fff;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        nav .logo { font-size: 1.5rem; font-weight: 600; color: #3498db; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: #fff; text-decoration: none; transition: 0.3s; }
+        nav ul li a:hover { color: #3498db; }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            padding: 0 20px;
+        }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 1rem; }
+        .hero p { font-size: 1.2rem; max-width: 600px; }
+        .btn {
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: #3498db;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .btn:hover { background: #2980b9; }
+/* Section Styling */
+        section { padding: 80px 10%; }
+        .section-title { text-align: center; margin-bottom: 50px; }
+        .section-title h2 { font-size: 2.5rem; position: relative; padding-bottom: 10px; }
+        .section-title h2::after {
+            content: '';
+            background: #3498db;
+            height: 3px;
+            width: 50px;
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Services Grid */
+        .services-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .service-box {
+            padding: 30px;
+            background: #f9f9f9;
+            border-radius: 10px;
+            text-align: center;
+            transition: 0.3s;
+            border: 1px solid #eee;
+        }
+        .service-box:hover { transform: translateY(-10px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .service-box i { font-size: 40px; color: #3498db; margin-bottom: 15px; }
+
+        /* About Section */
+        .about-flex { display: flex; align-items: center; gap: 40px; flex-wrap: wrap; }
+        .about-img { flex: 1; min-width: 300px; }
+        .about-img img { width: 100%; border-radius: 10px; }
+        .about-text { flex: 1; min-width: 300px; }/* Contact Form */
+        .contact-container { max-width: 700px; margin: 0 auto; }
+        .form-group { margin-bottom: 15px; }
+        input, textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; }
+        .submit-btn { background: #2c3e50; color: #fff; border: none; padding: 10px 20px; cursor: pointer; width: 100%; }
+
+        /* Footer */
+        footer { background: #2c3e50; color: #fff; text-align: center; padding: 20px 0; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">MY-BRAND</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Welcome to Our Platform</h1>
+        <p>আমরা আপনার ব্যবসার জন্য সেরা ডিজিটাল সমাধান প্রদান করি। আজই শুরু করুন আমাদের সাথে।</p>
+        <a href="#services" class="btn">Learn More</a>
+    </header>
+
+    <section id="services">
+        <div class="section-title"><h2>Our Services</h2></div>
+        <div class="services-container">
+            <div class="service-box"><h3>Web Design</h3><p>আধুনিক এবং রেসপন্সিভ ওয়েবসাইট ডিজাইন।</p></div>
+            <div class="service-box"><h3>SEO</h3><p>আপনার সাইটকে গুগল সার্চের শীর্ষে নিয়ে আসুন।</p></div>
+            <div class="service-box"><h3>Marketing</h3><p>সঠিক গ্রাহকের কাছে আপনার ব্র্যান্ড পৌঁছে দিন।</p></div>
+        </div>
+    </section><section id="about" style="background: #f4f4f4;">
+        <div class="section-title"><h2>About Us</h2></div>
+        <div class="about-flex">
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80" alt="About Us">
+            </div>
+            <div class="about-text">
+                <h3>Who We Are?</h3>
+                <p>আমরা একটি দক্ষ টিম যারা গত ৫ বছর ধরে টেকনোলজি ইন্ডাস্ট্রিতে কাজ করছি। আমাদের লক্ষ্য হলো সহজ এবং সাশ্রয়ী মূল্যে সবার কাছে প্রযুক্তি পৌঁছে দেওয়া।</p>
+                <br>
+                <p>আমাদের কাজের প্রধান বৈশিষ্ট্য হলো কোয়ালিটি এবং সময়মতো ডেলিভারি।</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="section-title"><h2>Contact Us</h2></div>
+        <div class="contact-container">
+            <form>
+                <div class="form-group"><input type="text" placeholder="Your Name" required></div>
+                <div class="form-group"><input type="email" placeholder="Your Email" required></div>
+                <div class="form-group"><textarea rows="5" placeholder="Your Message"></textarea></div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 My-Brand. All Rights Reserved. | Designed with ❤️</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>/* Portfolio Section */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 15px;
+        }
+        .portfolio-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            height: 250px;
+        }
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+        .portfolio-item:hover img { transform: scale(1.1); }
+
+        /* Pricing Table */
+        .pricing-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .pricing-card {
+            background: #fff;
+            padding: 40px 30px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            text-align: center;
+            flex: 1;
+            min-width: 250px;
+            max-width: 350px;
+            transition: 0.3s;
+        }
+        .pricing-card:hover { border-color: #3498db; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .pricing-card h3 { font-size: 1.8rem; margin-bottom: 10px; }
+        .pricing-card .price { font-size: 2.5rem; color: #3498db; font-weight: 600; }
+        .pricing-card ul { list-style: none; margin: 20px 0; }
+        .pricing-card ul li { margin-bottom: 10px; color: #666; }
+
+        /* FAQ Section */
+        .faq-container { max-width: 800px; margin: 0 auto; }
+        .faq-item { background: #fff; margin-bottom: 10px; border-radius: 5px; border: 1px solid #ddd; }
+        .faq-question { padding: 15px; cursor: pointer; font-weight: 600; background: #f9f9f9; }
+        .faq-answer { padding: 15px; display: none; border-top: 1px solid #ddd; }<section id="portfolio">
+        <div class="section-title"><h2>Our Portfolio</h2></div>
+        <div class="portfolio-grid">
+            <div class="portfolio-item"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=500&q=80"></div>
+            <div class="portfolio-item"><img src="https://images.unsplash.com/photo-1504868584819-f8e90526354c?auto=format&fit=crop&w=500&q=80"></div>
+            <div class="portfolio-item"><img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=500&q=80"></div>
+        </div>
+    </section>
+
+    <section id="pricing" style="background: #fdfdfd;">
+        <div class="section-title"><h2>Pricing Plans</h2></div>
+        <div class="pricing-container">
+            <div class="pricing-card">
+                <h3>Basic</h3>
+                <div class="price">$19<span>/mo</span></div>
+                <ul>
+                    <li>1 Website</li>
+                    <li>Basic Support</li>
+                    <li>Free Domain</li>
+                </ul>
+                <a href="#" class="btn">Choose Plan</a>
+            </div>
+            <div class="pricing-card" style="border-top: 5px solid #3498db;">
+                <h3>Pro</h3>
+                <div class="price">$49<span>/mo</span></div>
+                <ul>
+                    <li>5 Websites</li>
+                    <li>24/7 Support</li>
+                    <li>Custom Emails</li>
+                </ul>
+                <a href="#" class="btn">Choose Plan</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="section-title"><h2>Common Questions</h2></div>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">কিভাবে আমি সার্ভিস অর্ডার করব?</div>
+                <div class="faq-answer">আপনি আমাদের কন্টাক্ট ফরমে মেসেজ দিতে পারেন অথবা সরাসরি কল করতে পারেন।</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">পেমেন্ট মেথড কি কি?</div>
+                <div class="faq-answer">আমরা বিকাশ, নগদ এবং ব্যাংক ট্রান্সফার সাপোর্ট করি।</div>
+            </div>
+        </div>
+    </section>.portfolio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 15px; }
+        .portfolio-item { border-radius: 8px; overflow: hidden; height: 250px; }
+        .portfolio-item img { width: 100%; height: 100%; object-fit: cover; }
+        .faq-item { background: #f9f9f9; margin-bottom: 10px; border: 1px solid #ddd; }
+        .faq-question { padding: 15px; cursor: pointer; font-weight: 600; }
+        .faq-answer { padding: 15px; display: none; background: #fff; }
+        .contact-container { max-width: 700px; margin: 0 auto; }
+        input, textarea { width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px; }
+        .submit-btn { background: #2c3e50; color: #fff; border: none; padding: 12px; cursor: pointer; width: 100%; border-radius: 5px; }
+        footer { background: #2c3e50; color: #fff; text-align: center; padding: 20px 0; }
+    </style>
+</head>
